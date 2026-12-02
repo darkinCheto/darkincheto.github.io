@@ -160,3 +160,4 @@ xandr.com, 17779, RESELLER
 xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
+vungle.com, 6acd140dd97cf7c44f3bee94, DIRECT, c107d686becd2d77
